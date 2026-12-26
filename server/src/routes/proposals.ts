@@ -1,7 +1,8 @@
 import { Router, Request, Response } from 'express';
 import { and, count, desc, eq } from 'drizzle-orm';
 import { db } from '../db';
-import { proposals, users, ProposalStatus } from '../db/schema';
+import { proposals, users } from '../db/schema';
+type ProposalStatus = 'Applied' | 'Interviewing' | 'Won' | 'Lost';
 import { requireAuth } from '../middleware/auth';
 
 const router = Router();
