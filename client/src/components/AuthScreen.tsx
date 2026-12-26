@@ -1,4 +1,4 @@
-import { useState, FormEvent } from 'react';
+import { useState, type FormEvent } from 'react';
 import { Sparkles, Briefcase, ArrowRight } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
